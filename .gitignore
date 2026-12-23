@@ -1,0 +1,16 @@
+# Archivos de evidencia subidos por usuarios (no son código fuente)
+securetrack/uploads/*
+!securetrack/uploads/.gitkeep
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+
+# Config local con secretos (por si algún día mueves las credenciales a un .env)
+.env
+config.local.php
